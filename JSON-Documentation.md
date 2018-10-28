@@ -22,3 +22,19 @@ API: https://jobtogo-504b3.firebaseio.com/job.json
         "title": "need a car washer"      // String
     }
 ```
+***
+API: https://jobtogo-504b3.firebaseio.com/users.json
+- This is for updating the review for a user
+- Updating the job posted, job completed
+```
+{
+	"email": "user1@gmail.com",                           // string
+	"job_completed": 3,                                   // int
+	"job_posted": 2,                                      // int
+	"review": [                                           // [ [int, string] ]
+		[5, "This man is so good."],
+		[5, "Awesome"],
+		[5, "Easy job and give reasonable pay."]
+		]
+}
+```
