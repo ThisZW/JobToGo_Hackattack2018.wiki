@@ -8,7 +8,7 @@ API: https://jobtogo-504b3.firebaseio.com/job.json
 ```
     "-LPrk49SWsElYRb6NUw3": {             // JOB ID is auto generated
         "detail": "I need someone to wash my car and I pay well!", // String
-        "employee": false,                // Bool
+        "employee": NULL,                 // user_email(String) or NULL
         "employer": "user1@gmail.com",    // String
         "location": {
             "latitude": 37.7670169511878, // double
