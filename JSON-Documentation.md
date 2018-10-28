@@ -38,9 +38,3 @@ API: https://jobtogo-504b3.firebaseio.com/users.json
 		]
 }
 ```
-to use:
-```
-curl -X PATCH -d '{
-  "nickname": "Alan The Machine"
-}' \
-  'https://docs-examples.firebaseio.com/rest/saving-data/users/alanisawesome.json'
