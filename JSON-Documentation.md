@@ -38,3 +38,6 @@ API: https://jobtogo-504b3.firebaseio.com/users.json
 		]
 }
 ```
+
+## API Query Parameters
+[API Query Parameters](https://firebase.google.com/docs/reference/rest/database/#section-query-parameters)
